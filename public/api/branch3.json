@@ -1,0 +1,7 @@
+[
+  { "product": "Notebook", "revenue": 12.99 },
+  { "product": "Backpack", "revenue": 58.25 },
+  { "product": "Standing Desk", "revenue": 320.0 },
+  { "product": "Water Bottle", "revenue": 15.75 },
+  { "product": "Coffee Mug", "revenue": 22.75 }
+]
