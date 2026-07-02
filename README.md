@@ -2,6 +2,8 @@
 
 A small React app that aggregates product revenue across multiple branches.
 
+Live demo: https://revenue-aggregator-psi.vercel.app/
+
 ## What it does
 
 - Fetches `api/branch1.json`, `api/branch2.json`, and `api/branch3.json` in parallel.
